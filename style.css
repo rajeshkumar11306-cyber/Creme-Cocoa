@@ -154,7 +154,7 @@
     min-height: 100vh;
     background-image:
         linear-gradient(rgba(0,0,0,0.50), rgba(0,0,0,0.50)),
-        url("../CAKES/images/about.png");
+        url("about.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -209,7 +209,7 @@
     }
 }
 .cake-menu {
-    background-image: url("../CAKES/images/menuBG.jpeg");
+    background-image: url("menuBG.jpeg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
